@@ -33,7 +33,7 @@ This project will incorporate hardware interrupts
 N/A
 
 # Source Code Organization
-Buildroot Repository will be hosted at https://github.com/buildroot/buildroot/tree/2023.05.x \
+Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-erammos   \
 Application code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-erammos
 
 

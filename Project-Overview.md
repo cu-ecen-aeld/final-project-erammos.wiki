@@ -1,26 +1,36 @@
 TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+In this project will implement a motion detection app and a module from scratch, using a passive infrared sensor \
+A cli app will report any signals captured from the IR sensor, via a char linux driver that will communicate with the sensor leveraging raspberrypi's GPIO
 
+```mermaid
+flowchart LR
+sensor((IR sensor))
+driver(IR driver)
+app(App)
+pi(Raspberry PI)
+pi(Raspberry PI)---sensor;
+pi-.interrupt.->driver;
+driver<-.read status.-app;
+```
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+[Buildroot 2023.05.x](https://github.com/buildroot/buildroot/tree/2023.05.x)
 
 # Hardware Platform
+[Raspberry PI 4 - Model B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) \
+[PIR Sensor HC-SR501](https://components101.com/sensors/hc-sr501-pir-sensor) \
+![](https://maker.pro/storage/EzxREB4/thumb/EzxREB4bXOA0oJSqedw9TS24cUz9bPJPFpcdVldA.jpeg)
 TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
-
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+N/A
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+N/A
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+This project will incorporate hardware interrupts
 
 # Shared Material
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.

@@ -30,14 +30,11 @@ N/A
 This project will incorporate hardware interrupts
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+N/A
 
 # Source Code Organization
-TBD: Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
+Buildroot Repository will be hosted at https://github.com/buildroot/buildroot/tree/2023.05.x \
+Application code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-erammos
 
 
 ## Team project members:

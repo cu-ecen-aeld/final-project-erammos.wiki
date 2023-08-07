@@ -1,5 +1,3 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 In this project will implement a motion detection app and a module from scratch, using a passive infrared sensor \
 A cli app will report any signals captured from the IR sensor, via a char linux driver that will communicate with the sensor leveraging raspberrypi's GPIO

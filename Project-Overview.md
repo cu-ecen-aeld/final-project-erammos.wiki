@@ -20,7 +20,6 @@ driver<-.read status.-app;
 [Raspberry PI 4 - Model B](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) \
 [PIR Sensor HC-SR501](https://components101.com/sensors/hc-sr501-pir-sensor) \
 ![](https://maker.pro/storage/EzxREB4/thumb/EzxREB4bXOA0oJSqedw9TS24cUz9bPJPFpcdVldA.jpeg)
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 # Open Source Projects Used
 N/A
 
@@ -40,14 +39,9 @@ Buildroot or Yocto Repository will be hosted at [TBD]
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+N/A
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.[elias@arch final-project-erammos.wiki]

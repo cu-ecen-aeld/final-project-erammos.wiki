@@ -41,4 +41,4 @@ Application code will be hosted in in a repository at https://github.com/cu-ecen
 N/A
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.[elias@arch final-project-erammos.wiki]
+https://github.com/users/erammos/projects/3

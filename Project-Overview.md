@@ -24,7 +24,7 @@ driver<-.read status.-app;
 N/A
 
 # Previously Discussed Content
-N/A
+Will use a modified version of buildroot-rpi from buildroot-assignments-base to support raspberry pi 4
 
 # New Content
 This project will incorporate hardware interrupts
